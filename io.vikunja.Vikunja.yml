@@ -35,8 +35,8 @@ modules:
       - mv * /app/bin/extra/
     sources:
       - type: archive
-        url: https://dl.vikunja.io/desktop/v2.8.0/Vikunja%20Desktop-v2.8.0.tar.gz
-        sha256: 7a3ad655d5f26a49aac84d6cce02024dfa30d9c9e82867e5c6fba9243e5d2aca
+        url: https://dl.vikunja.io/desktop/v2.9.1/Vikunja%20Desktop-v2.9.1.tar.gz
+        sha256: 135e9cdfc27033ff3a3fa3273db6a300d7831d785f07dbedee4d6d466e6e278b
         only-arches: [x86_64]
       - type: file
         path: vikunja.sh
